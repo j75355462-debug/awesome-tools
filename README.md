@@ -1358,7 +1358,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [PDF2WEB](https://pdf2web.org/pdf-to-link/) — Turns a PDF into an expiring browser-reading link, with an optional password. **Free tier · no signup · 50 MiB per PDF · expiry from 1 to 168 hours.**
 - [PDF Fan](https://pdf.fan/pt-br/imagem-para-pdf/) — Combines and reorders JPG and PNG images into a single PDF using A4 or each image's dimensions. **Free · no account · up to 200 images and 25 MB per batch · images are processed in the browser, while a temporary copy of the finished PDF may be uploaded for download.**
 - [COIM Utility Kit — Merge PDFs](https://coim.uk/en/tools/merge) — Combines reordered PDFs and images into one PDF, with selectable paper size and margins for image pages. **Free · no account · merging runs in the browser without uploading files.**
-
+- [Dudi PDF Editor](https://dudipdfeditor.in/) — Browser-based PDF and document toolkit supporting target-size compression, merging, splitting, offline OCR, and Indian document and ID formatting. **Free · Local/offline · No sign-up, no watermarks.**
 ### OCR and document scanning
 <!-- verified: 2026-10-16 -->
 
